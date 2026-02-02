@@ -1,0 +1,13 @@
+<div class="container">
+  <h1>Gerador de QR Code</h1>
+  
+  <div class="input-group">
+    <input #urlInput type="text" placeholder="Cole seu link aqui (ex: https://google.com)">
+    <button (click)="gerar(urlInput.value)">Gerar QR Code</button>
+  </div>
+
+  <div *ngIf="qrImage" class="result">
+    <h3>Seu QR Code:</h3>
+    <img [src]="qrImage" alt="QR Code Gerado">
+  </div>
+</div>
